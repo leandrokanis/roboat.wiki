@@ -1,1 +1,1 @@
-![modelo-de-dominio](http://imgur.com/a/Oy7zQ)
+![modelo-de-dominio](http://i.imgur.com/70EBxZR.png)
