@@ -1,1 +1,3 @@
-![modelo-de-dominio](http://i.imgur.com/70EBxZR.png)
+.v2
+
+![modelo-de-dominio](http://i.imgur.com/LAuLrvQ.png)
